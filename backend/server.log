@@ -270,3 +270,15 @@
 2026-12-01 12:44:50,032 - db_helper - INFO - fetch_expenses_for_date called with 2024-09-30
 2026-12-01 12:47:42,041 - db_helper - INFO - fetch_expenses_for_date called with 2024-09-30
 2026-12-01 12:47:42,339 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-12-01 12:49:55,261 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2026-12-01 12:50:31,514 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2026-12-01 12:50:33,605 - db_helper - INFO - delete_expenses_for_date called with 2024-08-01
+2026-12-01 12:50:33,637 - db_helper - INFO - insert_expense called with date: 2024-08-01, amount: 1227.0, category: Rent, notes: Monthly rent payment
+2026-12-01 12:50:33,653 - db_helper - INFO - insert_expense called with date: 2024-08-01, amount: 300.0, category: Food, notes: Groceries for the week
+2026-12-01 12:50:33,665 - db_helper - INFO - insert_expense called with date: 2024-08-01, amount: 1200.0, category: Rent, notes: Monthly rent payment
+2026-12-01 12:50:33,676 - db_helper - INFO - insert_expense called with date: 2024-08-01, amount: 300.0, category: Food, notes: Groceries for the week
+2026-12-01 12:50:33,688 - db_helper - INFO - insert_expense called with date: 2024-08-01, amount: 15426.0, category: Shopping, notes: In Mall
+2026-12-01 12:50:48,399 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2026-12-01 12:50:50,457 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2026-12-01 12:51:02,392 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2026-12-01 12:51:04,477 - db_helper - INFO - fetch_monthly_summary called with 2024
