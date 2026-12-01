@@ -63,5 +63,4 @@ This project is an expense management system that consists of a Streamlit fronte
 1. **Run the Streamlit app:**:   
    ```commandline
         streamlit run frontend/app.py
->>>>>>> fcc5f0381a9190351d76e93a46daf7b01fa272cb
    ```
